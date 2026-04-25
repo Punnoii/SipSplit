@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SipSplit | ใครกิน ใครจ่าย</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="workspace">
+        <header class="topbar">
+          <div class="brand-block">
+            <img class="brand-logo" src="assets/logo.png" alt="ใครกิน ใครจ่าย" />
+            <div class="brand-copy">
+              <p class="eyebrow">SipSplit</p>
+              <h1>ใครกิน ใครจ่าย</h1>
+            </div>
+          </div>
+          <div class="topbar-actions">
+            <button class="ghost-button" type="button" id="loadDemoButton">โหลดตัวอย่าง</button>
+            <button class="ghost-button" type="button" id="clearButton">เริ่มใหม่</button>
+          </div>
+        </header>
+
+        <section class="panel">
+          <div class="section-head">
+            <h2>คนในวง</h2>
+            <div class="add-person">
+              <input id="personNameInput" type="text" placeholder="ชื่อเพื่อน" autocomplete="off" />
+              <button type="button" id="addPersonButton">+ เพิ่ม</button>
+            </div>
+          </div>
+          <div class="people-list" id="peopleList"></div>
+        </section>
+
+        <section class="items-area">
+          <div class="section-head items-head">
+            <h2>รายการที่ซื้อ</h2>
+            <button type="button" id="addItemButton">+ เพิ่มรายการ</button>
+          </div>
+          <div class="item-list" id="itemList"></div>
+        </section>
+      </section>
+
+      <aside class="summary-panel">
+        <section class="summary-card">
+          <div class="summary-title">
+            <div>
+              <p class="eyebrow">Result</p>
+              <h2>สรุปยอด</h2>
+            </div>
+            <strong id="grandTotalText">0 บาท</strong>
+          </div>
+
+          <div class="warning-list" id="warningList"></div>
+
+          <div class="summary-list" id="summaryList"></div>
+
+          <div class="transfer-block">
+            <h3>ต้องโอน</h3>
+            <div class="transfer-list" id="transferList"></div>
+          </div>
+        </section>
+      </aside>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
